@@ -2,7 +2,7 @@ Mehdi Ali – Portfolio
 
 Personal portfolio website showcasing my professional experience, skills, and selected projects as a Frontend & WordPress Developer.
 
-Live Project: https://lovable.dev/projects/YOUR_PROJECT_ID
+Live Project: https://devmehdi-ali.vercel.app/
 
 About
 
