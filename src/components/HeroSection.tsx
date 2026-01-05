@@ -172,7 +172,7 @@ export const HeroSection = () => {
 
       <div ref={contentRef} className="container mx-auto px-4 text-center relative z-10">
         <p className="hero-subtitle text-primary font-medium mb-4 tracking-wider uppercase text-sm opacity-0">
-          Senior Front-End & WordPress Developer
+          Senior Front-End & Web Developer
         </p>
 
         <h1
