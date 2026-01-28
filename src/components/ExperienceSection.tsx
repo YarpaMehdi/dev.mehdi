@@ -6,11 +6,17 @@ import { Briefcase } from "lucide-react";
 gsap.registerPlugin(ScrollTrigger);
 
 const experiences = [
+   {
+    company: "Trickleup",
+    role: "Senior Web Developer",
+    period: "",
+    current: true,
+  },
   {
     company: "Hybrid MediaWorks",
     role: "Senior Web Developer",
     period: "",
-    current: true,
+    current: false,
   },
   {
     company: "Koderlabs",
